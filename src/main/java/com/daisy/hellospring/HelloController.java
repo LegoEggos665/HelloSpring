@@ -12,6 +12,8 @@ public class HelloController {
 
         String name = "Daisy";
         model.addAttribute("name", name);
+        model.addAttribute("className", "Java");
+        model.addAttribute("classCode", 2545);
         return "hello";
     }
 
